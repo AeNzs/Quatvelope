@@ -1,0 +1,11 @@
+{
+  "name":"quatvelope", "description":"Interactive 3D Kumquat Angpao (Chinese New Year digital red packet) web app", "private":true, "type":"module", "engines":{"node":">=24"},
+  "scripts":{
+    "serve":"npm run build && npm start",
+    "dev":"concurrently -k npm:dev:server npm:dev:client",
+    "dev:server":"tsx watch server/index.ts", "dev:client":"vite",
+    "check":"tsc --noEmit", "test":"vitest run tests/api.test.ts", "build":"npm run check && vite build", "start":"node server/index.ts"
+  },
+  "dependencies":{"three":"^0.188.0","express":"^5.1.0","cookie-parser":"^1.4.7","dotenv":"^17.2.0"},
+  "devDependencies":{"vite":"^8.0.0","tsx":"^4.20.0","typescript":"^5.9.2","vitest":"^4.0.0","concurrently":"^9.2.0","@types/express":"^5.0.3","@types/node":"^24.0.0","@types/cookie-parser":"^1.4.9","@types/three":"^0.188.0"}
+}
